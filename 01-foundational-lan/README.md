@@ -4,11 +4,6 @@
 
 My primary objective for this iteration was to design and configure the initial LAN that would serve as the foundation for the larger network. The focus was on selecting appropriate switching hardware, configuring basic device settings and IPv4 addresses, and establishing local connectivity.
 
-Included below are personal notes (non-exhaustive) from my CCNA and Network+ studies that were especially useful in understanding and implementing this iteration.
-
-- [CCNA Notes](./supplemental/01-ccna-notes.pdf)
-- [Network+ Notes](./supplemental/01-netplus-notes.pdf)
-
 ---
 
 ## Design & Implementation
