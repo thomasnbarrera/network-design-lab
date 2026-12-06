@@ -4,13 +4,6 @@
 
 My primary objective in this iteration was to create multiple LANs, establish L3 connectivity between them using static routes, and test the functionality of default routes.
 
-Included below are personal notes (non-exhaustive) from my CCNA and Network+ studies that were especially useful in understanding and implementing this iteration.
-
-- [CCNA Notes](./supplemental/02-ccna-notes.pdf)
-- [Network+ Notes](./supplemental/02-netplus-notes.pdf)
-
----
-
 ## Design & Implementation
 
 ### Step 1
