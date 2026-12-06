@@ -1,16 +1,14 @@
 # Network Design Lab
 
-This repository documents a Cisco Packet Tracer network that I am designing and expanding alongside my CCNA studies.
+This repository documents a Cisco Packet Tracer network that I am designing and expanding.
 
 Major changes to the network will be documented as separate iterations within this repository. Each iteration will document the network at that point in its development.
 
-Most recent iteration: 01-foundational-lan
+Most recent iteration: 02-multi-lan-static-routing
 
 ## About the Project
 
-I am currently studying for the Cisco Certified Network Associate (CCNA), primarily using Jeremy's IT Lab along with additional networking resources.
-
-JITL's labs are enormously valuable for learning networking technologies and configurations, but I wanted a separate environment where the network is entirely dependent on my own understanding and decisions. This project begins with a simple network and evolves alongside my studies, introducing new technologies as I learn them and testing my ability to implement, and troubleshoot what I've learned.
+I wanted an environment where the network is entirely dependent on my own understanding and decisions. This project begins with a simple network and evolves alongside my studies, introducing new technologies as I learn them and testing my ability to implement, and troubleshoot what I've learned.
 
 Every major change requires me to understand:
 
